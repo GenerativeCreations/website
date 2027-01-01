@@ -1,0 +1,34 @@
+{
+  // Cloudflare Workers Static Assets (Next.js static export → ./out).
+  // Build:  pnpm run build   →   Deploy:  npx wrangler deploy
+  // Set NEXT_PUBLIC_UPFUND_URL as a BUILD variable in the CF project (it's inlined at build time)
+  // to point the live feature board at your deployed upfund URL.
+  "name": "generative-creations",
+  "compatibility_date": "2026-06-15",
+  // A tiny worker handles /api/* (the follow-along email signup) and the films in /tv/; everything else is static.
+  "main": "worker/index.ts",
+  "assets": {
+    "directory": "./out",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/api/*", "/tv/*.mp4", "/story-studio/media/*.mp4"]
+  },
+  // Follow-along email list (created 2026-09-29). New migrations go live with:
+  //   pnpm exec wrangler d1 migrations apply generative-creations --remote
+  // Locally, `pnpm preview` uses a local SQLite copy under .wrangler/.
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "generative-creations",
+      "database_id": "YOUR-DATABASE-ID",
+      "migrations_dir": "migrations"
+    }
+  ],
+  // Custom domain: generative-creations.com (+ www). Cloudflare zone confirmed
+  // active with no conflicting DNS records, so `wrangler deploy` will create the
+  // custom-domain routes, DNS records, and SSL cert automatically — one command.
+  "routes": [
+    { "pattern": "generative-creations.com", "custom_domain": true },
+    { "pattern": "www.generative-creations.com", "custom_domain": true }
+  ]
+}

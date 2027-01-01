@@ -1,0 +1,17 @@
+# Single-package repo — declare the root so pnpm 10.11+ (Cloudflare's build
+# image) doesn't error "packages field missing or empty" on install.
+packages:
+  - .
+ignoredBuiltDependencies:
+  - esbuild
+  - sharp
+  - unrs-resolver
+  - workerd
+# Skip releases less than a day old, so a hijacked one has time to be caught (pnpm 12 insists on it).
+minimumReleaseAge: 1440
+# The list above again, in the form pnpm 11 and later read.
+allowBuilds:
+  esbuild: false
+  sharp: false
+  unrs-resolver: false
+  workerd: false

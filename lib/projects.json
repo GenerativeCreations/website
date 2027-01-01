@@ -1,0 +1,252 @@
+[
+  {
+    "slug": "flowstate",
+    "name": "Flowstate",
+    "glyph": "🪶",
+    "status": "active",
+    "category": "tool",
+    "tagline": "A writing app with helpers that read your whole project.",
+    "description": "A quiet place to write. Ask a helper to edit the page with you, and you can always see which words are yours and which are AI's. Your pages are plain files on your own computer. You can write without AI too.",
+    "stack": [
+      "Mac",
+      "Windows",
+      "Linux"
+    ],
+    "more": [
+      "Listen to your draft, or speak it, on your own computer",
+      "Cite as you write, and get the list at the end",
+      "Free for Mac, Windows and Linux. It's an early version, so keep a backup"
+    ],
+    "download_url": "https://github.com/GenerativeCreations/flowstate-app/releases/latest"
+  },
+  {
+    "slug": "orchestrator",
+    "name": "Orchestrator",
+    "glyph": "🎛️",
+    "status": "active",
+    "category": "tool",
+    "tagline": "One screen for all your AI coding agents.",
+    "description": "Run several coding agents at once and see what each one is doing. Step in when one needs you, from your desk or your phone.",
+    "stack": [
+      "Coding agents",
+      "Desk and phone"
+    ]
+  },
+  {
+    "slug": "tableread",
+    "name": "TableRead",
+    "glyph": "🎬",
+    "status": "active",
+    "category": "tool",
+    "tagline": "Hear your screenplay read aloud, with a voice for each character.",
+    "description": "Bring in a script, listen to it, and pin notes to the exact lines they're about. When a new draft arrives, your notes come with it. Your scripts stay on your computer.",
+    "stack": [
+      "Scripts",
+      "Voices",
+      "Notes"
+    ],
+    "more": [
+      "Opens Final Draft, Fountain and PDF scripts",
+      "Send a script as one file, and your reader sends notes back",
+      "Free for Mac and Windows. It's a beta"
+    ],
+    "download_url": "https://github.com/GenerativeCreations/tableread/releases/latest"
+  },
+  {
+    "slug": "open-cinescript",
+    "name": "Open Cinescript",
+    "glyph": "🎥",
+    "status": "in_progress",
+    "category": "tool",
+    "tagline": "Turn a screenplay into a film, shot by shot.",
+    "description": "Write the script, turn it into shots, make video for each one, and cut it all on a timeline. Everything stays linked, so a clip knows which line it came from. Make the video on your own graphics card, or with a cloud service you choose. An early beta for Windows.",
+    "stack": [
+      "Script",
+      "Shots",
+      "Timeline"
+    ],
+    "repo_url": "https://github.com/GenerativeCreations/open-cinescript",
+    "download_url": "https://github.com/GenerativeCreations/open-cinescript/releases/latest"
+  },
+  {
+    "slug": "sqwirld",
+    "name": "SQWIRLD",
+    "glyph": "🐿️",
+    "status": "active",
+    "category": "game",
+    "tagline": "A free browser-based MMORPG. Someone has to be the top sqwirl.",
+    "description": "A cozy-but-deadly dungeon crawler inside one giant oak, where sqwirls compete to climb the world tree, topple the monsters there, and become the top sqwirl. No download, no sign-up required, runs in one browser tab.",
+    "stack": [
+      "MMORPG",
+      "Three.js",
+      "WebSockets"
+    ],
+    "site_url": "https://sqwirld.com",
+    "more": [
+      "Design your own sqwirl: fur, eyes, ears, tail, cheeks and level of chonk.",
+      "Latch onto any bark and climb, leap between branches, and glide off the top.",
+      "A twenty-five-chapter story, with towns, crafting and bosses all the way up to level 60."
+    ],
+    "repo_url": "https://github.com/GenerativeCreations/sqwirld"
+  },
+  {
+    "slug": "fluffa",
+    "name": "FLUFFA",
+    "glyph": "⚽",
+    "status": "active",
+    "category": "game",
+    "tagline": "World Cup football, but everyone is an animal.",
+    "description": "Animal football you play in the browser. Pick from 48 nations, field their wildest animals, and play live with friends. No download, no sign-up.",
+    "more": [
+      "48 nations and 214 animals, each with its own shape, coat and run.",
+      "Send a link and your friends are on the pitch: 5v5, 7v7 or 11v11, on a phone or a computer.",
+      "Take a nation through four knockout rounds to the trophy, alone or together."
+    ],
+    "stack": [
+      "Browser",
+      "Live multiplayer",
+      "Touch, keys or controller"
+    ],
+    "site_url": "https://fluffaworldcup.com",
+    "repo_url": "https://github.com/GenerativeCreations/fluffa"
+  },
+  {
+    "slug": "open-tactics",
+    "name": "Open Tactics",
+    "glyph": "♟️",
+    "status": "in_progress",
+    "category": "game",
+    "tagline": "A turn-based battle game across Renaissance Italy. Play it here.",
+    "description": "Sixteen chapters of battles where height, and which way everyone is facing, can decide the fight. The story and its characters are kept apart from the engine, so the same engine can run a completely different game.",
+    "stack": [
+      "Turn-based",
+      "Story",
+      "Engine"
+    ]
+  },
+  {
+    "slug": "upfund",
+    "name": "upfund",
+    "glyph": "💸",
+    "status": "in_progress",
+    "category": "infra",
+    "tagline": "Pre-orders for features. People pay once it ships.",
+    "description": "A board for your own website. Visitors vote on what you should build next, then pledge toward it. Their card is charged once, when you ship, and never if you don't. Real pledges aren't open yet, but there's a pretend board to try.",
+    "stack": [
+      "API",
+      "Stripe",
+      "Embeddable"
+    ],
+    "repo_url": "https://github.com/GenerativeCreations/upfund"
+  },
+  {
+    "slug": "nexus",
+    "name": "Nexus",
+    "glyph": "🌐",
+    "status": "concept",
+    "category": "platform",
+    "tagline": "Networking for crowded online worlds.",
+    "description": "Nexus is meant to tell each player only about what's near them, so a busy world stays fast, and to check every move on the server, so nobody can cheat. It grows out of what SQWIRLD already does, and it's planned to work with any game engine. It's still an idea on paper.",
+    "stack": [
+      "Online games",
+      "Any engine"
+    ]
+  },
+  {
+    "slug": "trubuvy",
+    "name": "Trubuvy",
+    "glyph": "🤝",
+    "status": "prototype",
+    "category": "platform",
+    "tagline": "A social network made of small circles you trust.",
+    "description": "Only about four people talk at once. When more join in, the conversation splits in two. People who know a subject count for more when it's voted on, and whoever had the idea first keeps the credit. It's a prototype.",
+    "stack": [
+      "Social",
+      "Small circles",
+      "Trust"
+    ]
+  },
+  {
+    "slug": "story-studio",
+    "name": "Story Studio",
+    "glyph": "🎬",
+    "status": "in_progress",
+    "category": "tool",
+    "tagline": "Write a story once, then film it or play it.",
+    "description": "Script, story map, storyboard, timeline and game levels in one app, so a change in one is a change in all of them. It brings Grant's writing, film and game tools together under one roof. Every old feature is being moved across now.",
+    "more": [
+      "Write a script, see it as shots, cut the film, or play it as a game",
+      "Agents can help, and you have the last word on what stays"
+    ],
+    "stack": [
+      "Writing",
+      "Film",
+      "Games"
+    ],
+    "site_url": "/story-studio/"
+  },
+  {
+    "slug": "vein",
+    "name": "Vein",
+    "glyph": "🍷",
+    "status": "active",
+    "category": "tool",
+    "tagline": "One window that opens nearly everything on your computer.",
+    "description": "Folders, files, programs and web pages in a single window, with tabs and split panes. Open a film beside its folder, look at a 3D model, search by what a picture shows, and undo nearly anything. For Windows and Mac.",
+    "more": [
+      "Opens pictures, film, PDFs, tables, code and 3D models",
+      "Split one tab into as many panes as you need",
+      "Your files stay on your computer"
+    ],
+    "stack": [
+      "Windows",
+      "macOS",
+      "Files"
+    ],
+    "repo_url": "https://github.com/GenerativeCreations/vein",
+    "site_url": "https://vein.red"
+  },
+  {
+    "slug": "fateblade",
+    "name": "Fateblade",
+    "glyph": "🗡️",
+    "status": "in_progress",
+    "category": "game",
+    "tagline": "An anime action RPG where the dead don't always rest.",
+    "description": "A story told in episodes, out among the stars, where a sword can be a promise. Explore, fight in real time, and make choices that stay with you. It's in development, in private test builds for now.",
+    "stack": [
+      "Story RPG",
+      "Action",
+      "Episodes"
+    ]
+  },
+  {
+    "slug": "starforge",
+    "name": "Starforge",
+    "glyph": "🌠",
+    "status": "prototype",
+    "category": "game",
+    "tagline": "An action RPG at a school in space, where you learn to bend the forces of the universe.",
+    "description": "Some students learn it through spells, some through steel, and the physics is the same for both. It runs in your browser. There's a playable admission trial in private, and a whole academy still to build.",
+    "stack": [
+      "Action RPG",
+      "Browser",
+      "Anime look"
+    ]
+  },
+  {
+    "slug": "veinos",
+    "name": "VeinOS",
+    "glyph": "🖥️",
+    "status": "prototype",
+    "category": "infra",
+    "tagline": "A calm desktop that's the same on every computer you own.",
+    "description": "One bar, one search, one way to switch windows. It sits on top of Windows or macOS, or runs as a whole system by itself. Talk instead of typing, and what you say never leaves the machine. Early and private: it still needs real testing on real computers.",
+    "stack": [
+      "Desktop",
+      "Windows",
+      "macOS",
+      "Linux"
+    ]
+  }
+]

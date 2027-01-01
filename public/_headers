@@ -1,0 +1,8 @@
+# Names here change whenever the contents do, so a browser may use its copy without asking first. Once the copy is older
+# than max-age it is still used at once, and checked in the background. So a "not found" caught in the middle of a deploy
+# is gone by the second visit after max-age, where "immutable" would pin it for a year. Pages have no spare copy
+# of their scripts, as the game does, so theirs is short: long enough to move around the site.
+/_next/static/*
+  Cache-Control: public, max-age=300, stale-while-revalidate=31536000
+/kept/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=31536000

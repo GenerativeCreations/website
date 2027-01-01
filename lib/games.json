@@ -1,0 +1,8 @@
+[
+  { "slug": "fluffa", "name": "FLUFFA", "clip": "Trailer", "blurb": "World Cup football, but everyone is an animal. Pick a nation and get on the pitch.", "play": "https://fluffaworldcup.com/play", "full": "https://fluffaworldcup.com" },
+  { "slug": "sqwirld", "name": "SQWIRLD", "clip": "Trailer", "blurb": "A free MMO inside one giant oak. Walk in as a guest, no sign-up.", "play": "", "full": "https://play.sqwirld.com/?door=guest" },
+  { "slug": "vein", "name": "Vein", "clip": "Trailer", "blurb": "One window for your files, on Windows and Mac.", "play": "", "full": "", "get": "https://vein.red" },
+  { "slug": "open-tactics", "name": "Open Tactics", "clip": "Real gameplay", "blurb": "Sixteen chapters of turn-based battles across Renaissance Italy. Pick Story Mode to get straight to the first one.", "play": "games/open-tactics/index.html", "full": "" },
+  { "slug": "story-studio", "name": "Story Studio", "clip": "Trailer", "blurb": "Write a scene once. Film it, or play it. In development.", "play": "", "full": "", "get": "/story-studio/" },
+  { "slug": "fateblade", "name": "Fateblade", "clip": "Trailer", "blurb": "An anime action RPG. In development.", "play": "", "full": "", "cc": true }
+]

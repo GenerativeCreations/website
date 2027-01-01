@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Story Studio</title>
+<meta name="claude:search" content="The website for Story Studio, a desktop app in development for writing a story and making it into a film or a game. It opens on one scene shown three ways, as grey blocking, as film and as a painted game, with handles to drag. Below are a trailer, pictures of the app, where stories can be sent, and what is still missing. Product landing page.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Story Studio is one app for the script, the shots, the film and the game. In development for Windows.">
+<meta name="theme-color" content="#ffcf1f">
+<meta property="og:title" content="Story Studio">
+<meta property="og:description" content="Write a scene once. Film it, or play it.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23ffcf1f'/%3E%3Cpath d='M8 9h16M8 16h16M8 23h9' stroke='%2314233a' stroke-width='3.4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <nav class="wrap" aria-label="Main">
+    <a class="mark" href="#top">Story Studio</a>
+    <a href="#app">The app</a>
+    <a href="#out">Where stories go</a>
+    <a href="#status">Progress</a>
+  </nav>
+</header>
+
+<main id="top">
+<section class="open">
+  <div class="wrap">
+    <div>
+      <h1>Write a scene once. Film it, or play it.</h1>
+      <p>Story Studio keeps the script, the shots, the cut and the game in one app, so a change to a line reaches all of them.</p>
+      <p class="go"><a class="btn" href="#trailer">Watch the trailer</a> <span>In development for Windows</span></p>
+    </div>
+    <pre aria-label="The scene, as written">EXT. THE PIER - DAWN
+
+RENEE waits by the water.
+
+          RENEE
+   You came.</pre>
+  </div>
+</section>
+
+<section class="stage" id="stage" aria-label="The same scene as blocking, film and game">
+  <div class="pic">
+    <video muted playsinline preload="auto" poster="media/pier-blocking.jpg" src="media/pier-blocking.mp4" aria-label="Two grey figures on a plain 3D pier"></video>
+    <video class="film" muted playsinline preload="auto" poster="media/pier-film.jpg" src="media/pier-film.mp4" aria-label="The same pier as live action: a woman in a red scarf walks toward someone in a yellow raincoat"></video>
+    <video class="game" muted playsinline preload="auto" poster="media/pier-game.jpg" src="media/pier-game.mp4" aria-label="The same pier painted like a game, with waves and a sunset"></video>
+    <button class="cut" id="cut-a" role="slider" aria-label="Edge between blocking and film" aria-valuemin="0" aria-valuemax="100" aria-valuenow="42"></button>
+    <button class="cut" id="cut-b" role="slider" aria-label="Edge between film and game" aria-valuemin="0" aria-valuemax="100" aria-valuenow="66"></button>
+  </div>
+  <div class="bar wrap">
+    <div class="pick" role="group" aria-label="Show">
+      <button data-a="42" data-b="66" aria-pressed="true">All three</button>
+      <button data-a="100" data-b="100" aria-pressed="false">Blocking</button>
+      <button data-a="0" data-b="100" aria-pressed="false">Film</button>
+      <button data-a="0" data-b="0" aria-pressed="false">Game</button>
+    </div>
+    <button class="again" id="again">Play again</button>
+    <p>Blocked and filmed on Story Studio’s 3D stage. The film and the game look were generated from that blocking with Gemini.</p>
+  </div>
+</section>
+
+<section class="ink" id="trailer">
+  <div class="wrap">
+    <h2>The trailer</h2>
+    <!-- To change the trailer, replace public/tv/story-studio.mp4 (the town's television shows it too), and trailer.jpg and trailer.vtt if they change too. -->
+    <video class="reel" controls playsinline preload="none" poster="media/trailer.jpg" src="../tv/story-studio.mp4">
+      <track kind="captions" srclang="en" label="English" src="media/trailer.vtt">
+    </video>
+    <p class="cap">79 seconds. The app in it is the real one, and its story, The Last Ferry, is our sample project.</p>
+  </div>
+</section>
+
+<section class="white" id="app">
+  <div class="wrap">
+    <div class="lead">
+      <h2>Every line carries its own shot</h2>
+      <p>Pictures sit beside the words they show. Rewrite a line and the picture that no longer fits is marked “Changed”, so you know what to make again.</p>
+    </div>
+    <img class="shot" src="media/script.jpg" width="1568" height="882" alt="The script page. Orin’s line now ends with “Truly”, and the picture beside it is marked Changed.">
+    <div class="two">
+      <figure><img class="shot" loading="lazy" src="media/choices.jpg" width="1568" height="882" alt="A screenplay page with two answers to choose from: Take the key, or Leave it here.">
+        <figcaption><h3>Choices, without code</h3><p>A choice sits on the page as its answers. Pick one and read on from there.</p></figcaption></figure>
+      <figure><img class="shot" loading="lazy" src="media/bible.jpg" width="1568" height="882" alt="The bible, with a page for Mara Voss and a page for Renée.">
+        <figcaption><h3>The bible beside it</h3><p>Who people are, what they wear and how many lines they have. Tick the pages you want in a pitch.</p></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sea">
+  <div class="wrap side">
+    <div>
+      <h2>Follow any path through the story</h2>
+      <p>The map lays out every scene and choice. Take one path and read it from start to end, with what the story remembers along the way.</p>
+      <p>Keep a path as a test run, and Studio tells you when a later change sends it somewhere else.</p>
+    </div>
+    <img class="shot" loading="lazy" src="media/paths.jpg" width="1568" height="882" alt="The story map in three acts, with one path highlighted and its lines listed on the right.">
+  </div>
+</section>
+
+<section class="white">
+  <div class="wrap">
+    <div class="lead">
+      <h2>From shot cards to a cut</h2>
+      <p>Each scene has its cards, in order. The timeline fills itself from them, and you can trim, add sound and export a film.</p>
+    </div>
+    <div class="pair">
+      <img class="shot" loading="lazy" src="media/shots.jpg" width="1568" height="882" alt="Shot cards for the tavern scene, each with its picture.">
+      <img class="shot" loading="lazy" src="media/cut.jpg" width="1568" height="882" alt="The timeline, filled with the story’s shots, with the scene’s timing below.">
+    </div>
+  </div>
+</section>
+
+<section class="ink">
+  <div class="wrap">
+    <div class="lead">
+      <h2>Build the place, then walk in</h2>
+      <p>Put rooms and furniture down in 3D, give your cast bodies that move, and stand in the scene before you choose where the camera goes.</p>
+    </div>
+    <div class="three">
+      <figure><img class="shot" loading="lazy" src="media/level.jpg" width="1568" height="882" alt="The tavern as a 3D room seen from above, with its tables, counter and bottles listed."><figcaption>Lay out the room</figcaption></figure>
+      <figure><img class="shot" loading="lazy" src="media/walk.jpg" width="1568" height="882" alt="A figure standing at the counter of the tavern, with the first line of the scene shown."><figcaption>Walk around in it</figcaption></figure>
+      <figure><img class="shot" loading="lazy" src="media/cast.jpg" width="1568" height="882" alt="Mara’s 3D body waving, above a row of movements: stand, walk, talk, wave, sit."><figcaption>Give Mara a wave</figcaption></figure>
+    </div>
+    <h3 class="sub">Then block the shot</h3>
+    <p class="note">These three were staged in Story Studio. The finished frames were generated from the blocking with Gemini.</p>
+    <div class="three" id="frames"></div>
+  </div>
+</section>
+
+<section class="play">
+  <img loading="lazy" src="media/play.jpg" width="1568" height="882" alt="The tavern scene playing full screen. It asks: What does she do? The answers are Take the key and Leave it here.">
+  <div class="wrap side">
+    <div>
+      <h2>Press Play and it’s a game</h2>
+      <p>The scene you wrote runs with its pictures, its lines and its choices.</p>
+      <p>The script stays open beside it and follows along, so when a line sounds wrong you fix it right there.</p>
+    </div>
+    <img class="shot" loading="lazy" src="media/beside.jpg" width="1568" height="882" alt="The game running on the right while the script follows on the left.">
+  </div>
+</section>
+
+<section class="white" id="out">
+  <div class="wrap">
+    <h2>Your story can leave</h2>
+    <dl>
+      <div><dt>Film</dt><dd>A finished video file, straight from the timeline.</dd></div>
+      <div><dt>Ren’Py</dt><dd>The whole story as a visual novel, with its choices.</dd></div>
+      <div><dt>Godot, Unreal and Blender</dt><dd>The levels you built, opened and checked in all three.</dd></div>
+    </dl>
+    <p class="note">Still being tested: scenes for RPG Maker, and timelines for Premiere, Resolve and Final Cut.</p>
+  </div>
+</section>
+
+<section class="sea">
+  <div class="wrap trio">
+    <h2>You stay in charge</h2>
+    <div><h3>Nothing paid starts by itself</h3><p>Every paid job shows its price first and waits for your yes. You can set a limit for the month.</p></div>
+    <div><h3>Your models or theirs</h3><p>Make pictures and clips with ComfyUI on your own graphics card. Paid services plug in too, and we’re still testing those.</p></div>
+    <div><h3>An agent that asks</h3><p>It works on the same script and shots you do. Its changes wait until you keep them or put them back.</p></div>
+  </div>
+</section>
+
+<section class="yellow" id="status">
+  <div class="wrap side">
+    <div>
+      <h2>It isn’t out yet</h2>
+      <p>The app pictures on this page come from our test version. There’s no download yet, because first we want to take one real scene all the way from the page to a film and a game.</p>
+      <p><a class="btn" href="#trailer">Watch the trailer</a></p>
+    </div>
+    <ul>
+      <li class="done"><b>Done</b>Script, map, shots, timeline, levels and play, together in one app</li>
+      <li class="now"><b>Now</b>The last tools from our older apps, and testing on Windows</li>
+      <li><b>Next</b>One real scene, start to end</li>
+      <li><b>Then</b>The first download</li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer class="ink">
+  <div class="wrap">
+    <p class="mark">Story Studio</p>
+    <p>Made by <a href="../">Generative Creations</a>. Finished footage and music generated with Google’s Gemini and Lyria. Story pictures made in Blender.</p>
+  </div>
+</footer>
+
+<script src="site.js"></script>
+</body>
+</html>

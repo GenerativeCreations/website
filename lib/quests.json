@@ -1,0 +1,389 @@
+{
+  "projects": [
+    {
+      "slug": "fluffa",
+      "quests": [
+        {
+          "title": "Career mode",
+          "sentence": "Start with a small club on a muddy pitch and take it all the way to the cup.",
+          "size": "L"
+        },
+        {
+          "title": "Penalty shoot-outs",
+          "sentence": "Settle a drawn match with a penalty shoot-out.",
+          "size": "M"
+        },
+        {
+          "title": "Cups between friends",
+          "sentence": "Set up a bracket where your friends play each other for the trophy.",
+          "size": "L"
+        },
+        {
+          "title": "Save your goals as clips",
+          "sentence": "Turn your best goals into short videos you can send to anyone.",
+          "size": "M"
+        },
+        {
+          "title": "Design your own kit",
+          "sentence": "Choose your team's colours and pattern instead of picking a ready-made kit.",
+          "size": "M"
+        },
+        {
+          "title": "Colour-blind friendly kits",
+          "sentence": "Tell the two teams apart at a glance, however you see colour.",
+          "size": "S"
+        }
+      ]
+    },
+    {
+      "slug": "sqwirld",
+      "quests": [
+        {
+          "title": "Expansion: The Frozen Forest",
+          "sentence": "A whole new winter land to climb, with its own town, story, creatures and bosses.",
+          "size": "L"
+        },
+        {
+          "title": "Expansion: The Great River",
+          "sentence": "Leave the oak by boat and explore the islands, rapids and river folk beyond it.",
+          "size": "L"
+        },
+        {
+          "title": "Custom costumes",
+          "sentence": "Design your own costume and wear it over your gear.",
+          "size": "M"
+        },
+        {
+          "title": "Build your own dungeon",
+          "sentence": "Make a dungeon, fill it with traps and creatures, and invite everyone in.",
+          "size": "L"
+        },
+        {
+          "title": "Expansion: The Mole Kingdom",
+          "sentence": "Dig into a kingdom far under the forest, with its own people, story and bosses.",
+          "size": "L"
+        }
+      ]
+    },
+    {
+      "slug": "vein",
+      "quests": [
+        {
+          "title": "Your files on your phone",
+          "sentence": "Open the files on your home computer from your phone, wherever you are.",
+          "size": "L"
+        },
+        {
+          "title": "Folders you share with friends",
+          "sentence": "Share a folder straight between two computers, with no cloud in between.",
+          "size": "L"
+        },
+        {
+          "title": "Add-ons",
+          "sentence": "Let anyone build new tools for Vein, and pick the ones you want.",
+          "size": "L"
+        },
+        {
+          "title": "Full Linux version",
+          "sentence": "Everything Vein does on Windows and Mac, on Linux too.",
+          "size": "L"
+        },
+        {
+          "title": "Open archives with a password",
+          "sentence": "Type the password and look inside locked zip and 7z files.",
+          "size": "S"
+        }
+      ]
+    },
+    {
+      "slug": "upfund",
+      "quests": [
+        {
+          "title": "Run a board as a team",
+          "sentence": "Several maintainers share one board, each with their own sign-in.",
+          "size": "L"
+        },
+        {
+          "title": "Upfund on your phone",
+          "sentence": "An app for maintainers to answer ideas and approve work from anywhere.",
+          "size": "L"
+        },
+        {
+          "title": "Boards in more languages",
+          "sentence": "Show a board in the language of the person reading it.",
+          "size": "M"
+        },
+        {
+          "title": "New ideas in your Discord",
+          "sentence": "Get a Discord message when someone posts an idea.",
+          "size": "S"
+        },
+        {
+          "title": "Hear when your idea ships",
+          "sentence": "Leave your email on an idea and get one message when it is finished.",
+          "size": "M"
+        },
+        {
+          "title": "GitLab and Codeberg projects",
+          "sentence": "Connect projects that don't live on GitHub.",
+          "size": "M"
+        },
+        {
+          "title": "Follow a board by feed",
+          "sentence": "Read new and shipped ideas in any feed reader.",
+          "size": "S"
+        }
+      ]
+    },
+    {
+      "slug": "open-cinescript",
+      "quests": [
+        {
+          "title": "Linux version",
+          "sentence": "Install and run Open Cinescript on Linux.",
+          "size": "L"
+        },
+        {
+          "title": "Subtitles in other languages",
+          "sentence": "Translate a film's subtitles and export them with it.",
+          "size": "M"
+        },
+        {
+          "title": "Studio in your language",
+          "sentence": "Menus and help in languages other than English.",
+          "size": "L"
+        },
+        {
+          "title": "Generate on AMD graphics cards",
+          "sentence": "Make video on your own computer with an AMD card.",
+          "size": "L"
+        }
+      ]
+    },
+    {
+      "slug": "flowstate",
+      "quests": [
+        {
+          "title": "Print-ready books",
+          "sentence": "Turn a finished draft into a designed paperback and a matching e-book.",
+          "size": "L"
+        },
+        {
+          "title": "Flowstate on your phone",
+          "sentence": "Write, dictate and pick up your pages wherever you are.",
+          "size": "L"
+        },
+        {
+          "title": "Export an e-book",
+          "sentence": "Turn a finished draft into an EPUB that e-readers can open.",
+          "size": "S"
+        },
+        {
+          "title": "Bring in Scrivener projects",
+          "sentence": "Open a Scrivener project with its chapters and notes in place.",
+          "size": "M"
+        },
+        {
+          "title": "Publish to your blog",
+          "sentence": "Send a finished page to WordPress or Ghost.",
+          "size": "M"
+        }
+      ]
+    },
+    {
+      "slug": "tableread",
+      "quests": [
+        {
+          "title": "Live table reads",
+          "sentence": "Bring your cast together online and read the script out loud.",
+          "size": "L"
+        },
+        {
+          "title": "Turn your script into an audio drama",
+          "sentence": "Add music and sound effects to the voices, and share a finished show.",
+          "size": "L"
+        },
+        {
+          "title": "Rehearse your part with AI",
+          "sentence": "Pick a role, and AI agents play everyone else in generated voices.",
+          "size": "L"
+        },
+        {
+          "title": "Cast and scene reports",
+          "sentence": "See who is in which scene, and how much each character says.",
+          "size": "S"
+        },
+        {
+          "title": "Easier-to-read pages",
+          "sentence": "Bigger text and a typeface made for readers with dyslexia.",
+          "size": "S"
+        },
+        {
+          "title": "Linux version",
+          "sentence": "Install and run TableRead on Linux.",
+          "size": "M"
+        }
+      ]
+    },
+    {
+      "slug": "open-tactics",
+      "quests": [
+        {
+          "title": "The whole story, voiced",
+          "sentence": "Hear every character speak, with a voice of their own.",
+          "size": "L"
+        },
+        {
+          "title": "A Silk Road campaign",
+          "sentence": "A new story with its own heroes, maps and battles.",
+          "size": "L"
+        },
+        {
+          "title": "Undo a move",
+          "sentence": "Take back a step before you choose an action.",
+          "size": "S"
+        },
+        {
+          "title": "Game controller support",
+          "sentence": "Play battles and menus with a controller.",
+          "size": "M"
+        },
+        {
+          "title": "New Game Plus",
+          "sentence": "Start again with your party and tougher enemies.",
+          "size": "M"
+        },
+        {
+          "title": "Colour-blind friendly battles",
+          "sentence": "Tell move, attack and danger squares apart without relying on colour.",
+          "size": "S"
+        }
+      ]
+    },
+    {
+      "slug": "story-studio",
+      "quests": [
+        {
+          "title": "Turn your story into a phone game",
+          "sentence": "Export a finished story as a game for iPhone and Android.",
+          "size": "L"
+        },
+        {
+          "title": "Linux version",
+          "sentence": "Install and run Story Studio on Linux.",
+          "size": "M"
+        },
+        {
+          "title": "Publish to itch.io",
+          "sentence": "Put a playable build on your itch.io page from the Studio.",
+          "size": "M"
+        }
+      ]
+    },
+    {
+      "slug": "veinos",
+      "quests": [
+        {
+          "title": "VeinOS on tablets",
+          "sentence": "The whole desktop, made for touch.",
+          "size": "L"
+        },
+        {
+          "title": "Your own wallpaper",
+          "sentence": "Put any picture behind your windows.",
+          "size": "S"
+        },
+        {
+          "title": "More than one desktop",
+          "sentence": "Keep work and play on separate desktops and switch between them.",
+          "size": "M"
+        },
+        {
+          "title": "Dictation in more languages",
+          "sentence": "Speak instead of typing in languages other than English.",
+          "size": "M"
+        },
+        {
+          "title": "Works with a screen reader",
+          "sentence": "Use the whole desktop without seeing it.",
+          "size": "L"
+        }
+      ]
+    },
+    {
+      "slug": "fateblade",
+      "quests": [
+        {
+          "title": "Boss rush",
+          "sentence": "Fight the bosses one after another against the clock.",
+          "size": "M"
+        },
+        {
+          "title": "Photo mode",
+          "sentence": "Freeze the action, move the camera and take the shot.",
+          "size": "M"
+        },
+        {
+          "title": "Play in your language",
+          "sentence": "Menus and subtitles in languages other than English.",
+          "size": "L"
+        },
+        {
+          "title": "Split-screen play",
+          "sentence": "Play together on one screen.",
+          "size": "L"
+        }
+      ]
+    },
+    {
+      "slug": "starforge",
+      "quests": [
+        {
+          "title": "Build your own trial",
+          "sentence": "Make a trial for other students, and share it for anyone to try.",
+          "size": "L"
+        },
+        {
+          "title": "A classmate's story",
+          "sentence": "A new side chapter, played as one of the other students.",
+          "size": "L"
+        },
+        {
+          "title": "Invent your own spells",
+          "sentence": "Mix the powers you have learned into a spell that is only yours.",
+          "size": "L"
+        },
+        {
+          "title": "Play in your language",
+          "sentence": "Menus and dialogue in languages other than English.",
+          "size": "L"
+        }
+      ]
+    },
+    {
+      "slug": "nexus",
+      "quests": [
+        {
+          "title": "Unity plug-in",
+          "sentence": "Add Nexus multiplayer to a Unity game.",
+          "size": "L"
+        },
+        {
+          "title": "Unreal plug-in",
+          "sentence": "Add Nexus multiplayer to an Unreal game.",
+          "size": "L"
+        },
+        {
+          "title": "Starter multiplayer game",
+          "sentence": "A small finished game to copy and build on.",
+          "size": "M"
+        },
+        {
+          "title": "See your game's traffic live",
+          "sentence": "Watch what players send and receive, to find lag.",
+          "size": "M"
+        }
+      ]
+    }
+  ]
+}

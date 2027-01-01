@@ -1,0 +1,33 @@
+{
+  "name": "generative-creations",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build && node scripts/inline-css.mjs && node scripts/front.mjs --site",
+    "start": "next start",
+    "lint": "eslint",
+    "build:game": "node scripts/game.mjs",
+    "test:game": "cargo test --manifest-path rust/Cargo.toml && node scripts/game.mjs --check",
+    "preview:game": "node scripts/front.mjs",
+    "preview": "pnpm build && wrangler d1 migrations apply generative-creations --local && wrangler dev --ip 127.0.0.1 --port 8791",
+    "check:board": "node scripts/check-board-bundle.mjs"
+  },
+  "dependencies": {
+    "next": "16.5.3",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "esbuild": "^0.28.2",
+    "eslint": "^9",
+    "eslint-config-next": "16.5.3",
+    "tailwindcss": "^4",
+    "typescript": "^5",
+    "wrangler": "4.177.0"
+  }
+}

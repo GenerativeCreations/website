@@ -1,0 +1,21 @@
+{
+  "year": 2026,
+  "stops": [
+    { "slug": "open-cinescript", "name": "Open Cinescript", "start": "03-05", "done": null, "now": "Early beta out" },
+    { "slug": "open-tactics", "name": "Open Tactics", "start": "03-10", "done": null, "now": "Playable on the quay" },
+    { "slug": "flowstate", "name": "Flowstate", "start": "06-05", "done": null, "now": "Out now, version 0.4.0" },
+    { "slug": "orchestrator", "name": "Orchestrator", "start": "06-07", "done": null, "now": "Version 0.1 built, not public" },
+    { "slug": "tableread", "name": "TableRead", "start": "06-08", "done": null, "now": "Out now, in beta" },
+    { "slug": "sqwirld", "name": "SQWIRLD", "start": "06-10", "done": "09-07", "doneGuess": true, "now": "Live at sqwirld.com" },
+    { "slug": "upfund", "name": "upfund", "start": "06-15", "done": null, "now": "Code is out, payments still off" },
+    { "slug": "site", "name": "This website", "start": "06-15", "done": "12-31", "now": "You're standing in it" },
+    { "slug": "trubuvy", "name": "Trubuvy", "start": "06-16", "done": null, "now": "Prototype" },
+    { "slug": "fluffa", "name": "FLUFFA", "start": "06-19", "done": "12-31", "now": "Live at fluffaworldcup.com" },
+    { "slug": "nexus", "name": "Nexus", "start": "07-04", "startGuess": true, "done": null, "now": "On the drawing board" },
+    { "slug": "starforge", "name": "Starforge", "start": "07-04", "done": null, "now": "Playable trial, private" },
+    { "slug": "fateblade", "name": "Fateblade", "start": "10-20", "done": null, "now": "In private test builds" },
+    { "slug": "story-studio", "name": "Story Studio", "start": "12-23", "startGuess": true, "done": null, "now": "Coming together now" },
+    { "slug": "vein", "name": "Vein", "start": "12-30", "done": "12-31", "now": "Live at vein.red" },
+    { "slug": "veinos", "name": "VeinOS", "start": "12-31", "done": null, "now": "First builds, private" }
+  ]
+}
